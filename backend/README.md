@@ -15,7 +15,7 @@ backend/
 ├── main.py
 ├── requirements.txt
 ├── README.md
-└── biobert-lora-ncbi-disease/
+└── DiseaseAnalyser/
     ├── adapter_config.json
     ├── adapter_model.safetensors
     ├── special_tokens_map.json
