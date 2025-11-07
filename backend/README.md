@@ -2,9 +2,7 @@
 
 This directory contains the Python/FastAPI backend for the BioBERT Disease Analyzer.
 
-## Important Note
 
-**Lovable cannot run Python backends.** This code is provided as a reference implementation that you'll need to run separately on your local machine.
 
 ## Setup Instructions
 
